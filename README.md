@@ -54,11 +54,11 @@ START → │ llm_call │ ──── yes ─────→ │ tool_node │
 - Python 3.10+
 - A [DeepSeek API key](https://platform.deepseek.com/)
 
-## Installation
+## Installation (Windows)
 
-```bash
+```
 source python -m venv .venv
-source .venv/bin/activate       # Windows: .venv\Scripts\activate
+source .venv/Sripts/activate
 <venv> pip install uv
 <venv> uv sync
 ```
