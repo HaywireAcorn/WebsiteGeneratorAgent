@@ -57,7 +57,7 @@ START → │ llm_call │ ──── yes ─────→ │ tool_node │
 ## Installation
 
 ```bash
-python -m venv .venv
+source python -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
 <venv> pip install uv
 <venv> uv sync
