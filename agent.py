@@ -55,7 +55,7 @@ def list_files(path: str, recursive: bool):
             recursive (bool): Whether or not to recurse into sub-folders
     '''
     print(f'Listing Files: {path}')
-    return list(Path(SITE_DIR / path).resolve().rglob('*')) if recursive else list(path.iterdir())
+    return str(list(Path(SITE_DIR / path).resolve().rglob('*')) if recursive else list(path.iterdir()))
 
 @tool
 def get_link_content(url: str) -> bytes:
@@ -66,7 +66,7 @@ def get_link_content(url: str) -> bytes:
     '''
 
     print(f'Reading from Web: {url}')
-    return requests.get(url).content
+    return str(requests.get(url).content)
 
 tools = [write_file, read_file, get_link_content, list_files]
 tools_by_name = {tool.name: tool for tool in tools}
